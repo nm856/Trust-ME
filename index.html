@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f7f4" />
+    <title>Trust ME — Secure checkout</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Trust ME home"><span class="brand-mark">T</span> Trust<span>ME</span></a>
+      <span class="secure-label"><span aria-hidden="true">🔒</span> Secure checkout</span>
+    </header>
+
+    <main class="checkout-layout">
+      <section class="checkout-panel" aria-labelledby="page-title">
+        <p class="eyebrow">MARKETPLACE CHECKOUT</p>
+        <h1 id="page-title">Choose how to pay</h1>
+        <p class="intro">Select a payment method. Your payment details are handled by the payment provider—not stored by Trust ME.</p>
+
+        <form id="payment-form">
+          <fieldset class="payment-options">
+            <legend class="sr-only">Available payment methods</legend>
+
+            <label class="payment-option">
+              <input type="radio" name="payment-method" value="easypaisa" />
+              <span class="option-icon wallet easypaisa-icon" aria-hidden="true">e</span>
+              <span class="option-copy"><strong>Easypaisa</strong><small>Pay with your Easypaisa account</small></span>
+              <span class="option-tag">Pakistan</span>
+            </label>
+
+            <label class="payment-option">
+              <input type="radio" name="payment-method" value="jazzcash" />
+              <span class="option-icon wallet jazzcash-icon" aria-hidden="true">J</span>
+              <span class="option-copy"><strong>JazzCash</strong><small>Pay with your JazzCash account</small></span>
+              <span class="option-tag">Pakistan</span>
+            </label>
+
+            <label class="payment-option">
+              <input type="radio" name="payment-method" value="card" />
+              <span class="option-icon card-icon" aria-hidden="true">▰</span>
+              <span class="option-copy"><strong>Credit or debit card</strong><small>Visa cards accepted through Stripe</small></span>
+              <span class="card-brands" aria-label="Visa"><b>VISA</b></span>
+            </label>
+
+            <label class="payment-option">
+              <input type="radio" name="payment-method" value="paypal" />
+              <span class="option-icon paypal-icon" aria-hidden="true">P</span>
+              <span class="option-copy"><strong>PayPal</strong><small>Pay with your PayPal account</small></span>
+              <span class="option-tag">International</span>
+            </label>
+          </fieldset>
+
+          <p class="provider-note" id="provider-note" aria-live="polite">Choose a method to see its checkout details.</p>
+          <button class="pay-button" id="pay-button" type="submit" disabled>Continue to payment</button>
+          <p class="demo-note">Demo checkout: no payment will be charged.</p>
+        </form>
+      </section>
+
+      <aside class="order-card" aria-label="Order summary">
+        <div class="order-heading"><h2>Your booking</h2><span class="status-pill">Pending</span></div>
+        <div class="listing">
+          <div class="listing-image" aria-hidden="true">📷</div>
+          <div><p class="listing-title">Canon EOS camera</p><p class="listing-meta">Rental · 1 day</p></div>
+        </div>
+        <div class="divider"></div>
+        <div class="price-row"><span>Rental price</span><span>Rs 2,500</span></div>
+        <div class="price-row"><span>Service fee</span><span>Rs 150</span></div>
+        <div class="divider"></div>
+        <div class="price-row total"><span>Total</span><span>Rs 2,650</span></div>
+        <p class="order-footnote">The owner receives payment according to the marketplace booking and payout terms.</p>
+      </aside>
+    </main>
+
+    <footer><span>© 2026 Trust ME</span><span>Payments must be enabled by a verified merchant account.</span></footer>
+  </body>
+</html>
